@@ -1,5 +1,6 @@
 package com.example.txnapi.model;
 
+
 public class Transaction {
     private String transactionId;
     private double amount;
@@ -118,4 +119,15 @@ public class Transaction {
 
     public void setFraudStatus(String fraudStatus) {
     }
+    private int fraudScore;
+
+    public int getFraudScore() {
+        return fraudScore;
+    }
+
+    public void setFraudScore(int fraudScore) {
+        this.fraudScore = fraudScore;
+    }
+
 }
+

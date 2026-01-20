@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Transaction History</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Transaction History</h2>
+
+<!-- Filter -->
+<select id="riskFilter" onchange="filterTransactions()">
+    <option value="all">All</option>
+    <option value="High">High Risk</option>
+    <option value="Medium">Medium Risk</option>
+    <option value="Low">Low Risk</option>
+</select>
+
+<table border="1" width="100%">
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Amount</th>
+        <th>Risk</th>
+        <th>Status</th>
+    </tr>
+    </thead>
+    <tbody id="txnTable"></tbody>
+</table>
+
+<script src="app.js"></script>
+</body>
+</html>
